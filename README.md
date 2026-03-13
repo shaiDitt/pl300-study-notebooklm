@@ -1,6 +1,6 @@
 # 📊 Estudo Preparatório para Certificação PL-300: Microsoft Power BI Data Analyst com IA
 
-Este repositório apresenta a organização e os artefatos de estudo desenvolvidos para a obtenção da certificação **PL-300 (Microsoft Power BI Data Analyst)**. O projeto destaca a utilização de **Inteligência Artificial** para otimizar o aprendizado técnico, transformando documentação extensa e vídeos em materiais de revisão estruturados.
+Este repositório apresenta a organização e os artefatos de estudo desenvolvidos para a obtenção da certificação **PL-300 (Microsoft Power BI Data Analyst)**. O projeto destaca a utilização de **Inteligência Artificial** para otimizar o aprendizado técnico, transformando documentação extensa e vídeos em materiais de revisão estruturados através do **NotebookLM**.
 
 ---
 
@@ -12,110 +12,106 @@ Este projeto foi desenvolvido como parte de um desafio prático da **DIO (Digita
 
 ## 🚀 Objetivos do Projeto
 
-- **Organização de Conteúdo:** Consolidar múltiplas fontes de estudo (oficiais e comunitárias) em um único ambiente de consulta.
-- **Aprendizado Acelerado:** Utilizar IA para gerar resumos executivos de módulos complexos da Microsoft.
-- **Preparação Prática:** Criar glossários de termos técnicos e flashcards para fixação de conceitos com maior peso no exame.
-- **Curadoria Inteligente:** Filtrar os tópicos mais relevantes com base em simulados e guias de "Cheat Sheet".
+* **Organização de Conteúdo:** Consolidar múltiplas fontes de estudo (oficiais e comunitárias) em um único ambiente de consulta.
+* **Aprendizado Acelerado:** Utilizar IA para gerar resumos executivos de módulos complexos da Microsoft.
+* **Preparação Prática:** Criar glossários de termos técnicos e flashcards para fixação de conceitos com maior peso no exame.
+* **Curadoria Inteligente:** Filtrar os tópicos mais relevantes com base em simulados e guias oficiais.
 
 ---
 
 ## 🧠 O que é o NotebookLM?
 
-O **NotebookLM** é uma ferramenta de pesquisa e escrita baseada em IA do Google, projetada para ajudar os usuários a compreender textos complexos. Diferente de outros modelos, ele baseia suas respostas **exclusivamente nas fontes fornecidas pelo usuário**, garantindo maior fidelidade ao conteúdo de estudo e minimizando alucinações.
+O **NotebookLM** é uma ferramenta de pesquisa e escrita baseada em IA do Google. Diferente de outros modelos, ele baseia suas respostas **exclusivamente nas fontes fornecidas pelo usuário**, garantindo maior fidelidade ao conteúdo de estudo e minimizando alucinações.
+
+> 🔗 **Acesse meu Caderno de Estudos:** [Visualizar NotebookLM - PL-300](https://notebooklm.google.com/notebook/a4103cd6-8da3-4ba3-9833-66006b26e8b6)
 
 ---
 
 ## 📚 Curadoria de Fontes Utilizadas
 
-A base de conhecimento deste projeto foi construída a partir de:
+A base de conhecimento deste projeto foi construída a partir da seleção criteriosa das seguintes fontes:
 
-- **Documentação Oficial (Microsoft Learn):** Roteiros de aprendizagem sobre preparação de dados, modelagem semântica, visualização e governança.
-- **Vídeos Técnicos (YouTube):** Transcrições de cursos de preparação para o exame PL-300 dos canais *TheDataGuyIsb*, *CertyIQ* e *Analytical Guy*.
-- **Simulados e Guias Práticos:** PDFs de exames práticos da *SkillCertPro* e guias de revisão rápida ("Master Cheat Sheet").
+### 📄 Documentação Oficial (Microsoft Learn)
+* [Gerenciar e proteger o Power BI](https://learn.microsoft.com/pt-br/training/paths/manage-secure-power-bi/)
+* [Modelar dados no Power BI](https://learn.microsoft.com/pt-br/training/paths/model-data-power-bi/)
+* [Curso PL-300T00: Microsoft Power BI Data Analyst](https://learn.microsoft.com/pt-br/training/courses/pl-300t00)
+* [Criar e usar relatórios eficazes](https://learn.microsoft.com/pt-br/training/paths/power-bi-effective/)
 
+### 🎥 Vídeos e Transcrições (YouTube)
+* [PL-300 Full Course - Canal TheDataGuyIsb](https://www.youtube.com/watch?v=9rW8jus9Hl8)
+* *Transcrições de aulas selecionadas dos canais CertyIQ e Analytical Guy.*
+
+### 📝 Simulados e Guias Práticos
+* [PL-300: Practice Exam 1 (60 questions) – The Data Community](https://thedatacommunity.com/) *(Link exemplo para referência)*
+* [PL-300: Practice Exam 2 (60 questions) – The Data Community](https://thedatacommunity.com/) *(Link exemplo para referência)*
+* Guia de revisão rápida ("Master Cheat Sheet") em formato PDF.
+
+### 📂 Materiais em PDF (Carregados no NotebookLM)
+* PDFs de exames práticos da *SkillCertPro* e guias de revisão rápida ("Master Cheat Sheet").
 ---
 
 ## 🛠️ Engenharia de Prompts Utilizada
 
-Para extrair o melhor da IA neste estudo, foram aplicadas as seguintes estratégias:
+Para extrair o melhor da IA neste estudo, utilizei o seguinte **Prompt Mestre**:
 
-- **Contextualização de Papel:**  
-  `"Aja como um instrutor especialista em Power BI e explique a diferença entre medidas implícitas e explícitas com base nas fontes."`
-
-- **Extração Estruturada:**  
-  `"Crie uma tabela comparativa entre os modos de armazenamento Import, DirectQuery e Dual Mode."`
-
-- **Criação de Questões:**  
-  `"Gere perguntas de múltipla escolha focadas no domínio de 'Modelagem de Dados', que representa 25-30% da prova."`
+> "Com base exclusivamente nas fontes fornecidas, age como um tutor especialista na certificação Microsoft PL-300 e elabora um Miniguia de Estudo Estruturado. O guia deve conter as seguintes secções: Resumo Estruturado por Domínio, Glossário Técnico e Manual de Revisão (Prompts Reutilizáveis)."
 
 ---
 
-## 🔧 Troubleshooting: Dificuldades e Melhorias
+## ## 📖 Miniguia de Estudo: Certificação PL-300
 
-- **Dificuldade:** Respostas muito genéricas que não citavam as fontes.  
-  **Melhoria:** Inclusão de restrições de resposta (`"Responda apenas utilizando os documentos fornecidos"`) e solicitações de citações diretas.
+### 📑 Resumo Estruturado por Domínio
 
-- **Dificuldade:** Complexidade excessiva em fórmulas DAX.  
-  **Melhoria:** Solicitação de quebra de lógica por partes, explicando cada função (ex.: `CALCULATE`, `FILTER`, `ALL`) separadamente.
+O exame é dividido em quatro áreas principais, fundamentais para o domínio da ferramenta:
 
----
+**1. Preparar os Dados (25-30%)**
+* **Modos de Armazenamento:** Import (performance e cópia local) vs. DirectQuery (consulta em tempo real).
+* **Query Folding:** Capacidade do Power Query de empurrar transformações para o banco de dados de origem.
+* **Perfil de Dados (Data Profiling):** Identificação de erros e anomalias via *Column Quality* e *Distribution*.
 
-## 📖 Miniguia de Estudo: Certificação PL-300
+**2. Modelar os Dados (25-30%)**
+* **Star Schema (Esquema Estrela):** Design recomendado que separa Tabelas Fato de Tabelas Dimensão.
+* **Cardinalidade:** Definição da natureza dos relacionamentos (geralmente 1:N).
+* **Contexto de Avaliação:** Entendimento entre Contexto de Filtro e Contexto de Linha no DAX.
 
-O exame é dividido em quatro domínios principais com pesos específicos:
+**3. Visualizar e Analisar os Dados (25-30%)**
+* **Visuais de IA:** *Key Influencers* e *Decomposition Tree* para análise de causa raiz.
+* **Bookmarks (Indicadores):** Captura de estados para navegação e storytelling.
+* **Sync Slicers:** Sincronização de filtros entre diferentes páginas do relatório.
 
-- **Preparar os Dados (25-30%)**  
-  Conectar a fontes, limpar e transformar dados via Power Query.
-
-- **Modelar os Dados (25-30%)**  
-  Desenvolver modelos semânticos, criar cálculos com DAX e otimizar performance.
-
-- **Visualizar e Analisar os Dados (25-30%)**  
-  Criar relatórios, aprimorar a usabilidade e identificar padrões/tendências.
-
-- **Implantar e Manter Ativos (15-20%)**  
-  Gerenciar workspaces, dashboards e configurar segurança (RLS/OLS).
-
-**Requisito de aprovação:** Mínimo de 700 pontos em uma escala de 1000.
+**4. Implantar e Manter Ativos (15-20%)**
+* **Row-Level Security (RLS):** Restrição de acesso aos dados com base no perfil do usuário.
+* **Funções de Workspace:** Níveis de permissão (Admin, Member, Contributor e Viewer).
+* **Endosso de Conteúdo:** Uso de selos *Promoted* e *Certified* para dados confiáveis.
 
 ---
 
-## 📋 Glossário de Principais Conceitos
+### 📕 Glossário Técnico
 
-- **DAX (Data Analysis Expressions):** Linguagem de fórmulas para criar cálculos personalizados e lógica de negócios.  
-- **Power Query (M):** Motor de transformação de dados utilizado para extração e limpeza (ETL).  
-- **Star Schema (Esquema Estrela):** Design de modelo que separa dados fatos (medidas) de dados dimensão (atributos), otimizando a performance.  
-- **RLS (Row-Level Security):** Recurso que restringe o acesso aos dados para usuários específicos com base em filtros lógicos.  
-- **DirectQuery:** Modo de conexão que consulta os dados diretamente na fonte em tempo real, sem importação para o Power BI.
-
----
-
-## 🗂️ Flashcards de Revisão
-
-- **F:** Qual a cardinalidade recomendada em um Star Schema?  
-  **V:** Um-para-muitos (1:N), das tabelas dimensão para a tabela fato.
-
-- **F:** O que faz o recurso *Query Folding*?  
-  **V:** Empurra as transformações do Power Query de volta para o banco de dados de origem para economizar recursos.
-
-- **F:** Qual a função do *On-premises Data Gateway*?  
-  **V:** Atua como uma ponte para permitir que o serviço do Power BI atualize dados de fontes locais.
-
-- **F:** Diferença entre Relatório e Dashboard?  
-  **V:** Relatórios têm múltiplas páginas e são interativos; Dashboards são uma página única com visuais fixados de diversos relatórios.
+* **DAX (Data Analysis Expressions):** Linguagem de fórmulas para cálculos e lógica de negócios.
+* **Star Schema:** Modelo de dados otimizado que centraliza fatos e os circunda com dimensões.
+* **RLS (Row-Level Security):** Recurso de segurança que filtra linhas conforme o login do usuário.
+* **Power Query (M):** Motor de ETL para extração, transformação e carga de dados.
+* **Data Gateway:** Ponte de segurança entre o Power BI Service e fontes de dados locais.
+* **Medida (Measure):** Cálculo dinâmico em DAX avaliado no momento da consulta.
 
 ---
 
-## 📝 Prompts Reutilizáveis para Revisão
+### 📝 Manual de Revisão (Prompts Reutilizáveis)
 
-- `"Resuma os requisitos de segurança do domínio 'Implantar e Manter Ativos' em tópicos."`  
-- `"Explique o conceito de transição de contexto no DAX com um exemplo prático presente nos simulados."`  
-- `"Liste os passos para configurar uma atualização agendada usando um gateway."`
+Utilize estes prompts para simular desafios reais do exame:
+
+1.  **Cenário de Conexão:** *"Um relatório DirectQuery quebra ao ser publicado para uma fonte SQL local. Explique os passos necessários envolvendo o Gateway para corrigir isso."*
+2.  **Lógica DAX:** *"Explique a diferença técnica entre usar SUM dentro de uma Medida vs Coluna Calculada em termos de performance."*
+3.  **Análise de Desempenho:** *"Simule uma questão sobre relatório lento. Apresente três soluções de otimização mencionadas nos materiais de estudo."*
+4.  **Engenharia de Modelagem:** *"Por que transformar Snowflake em Star Schema é benéfico? Use os conceitos de cardinalidade."*
+5.  **Segurança Dinâmica:** *"Crie um guia para implementar RLS Dinâmico com a função USERPRINCIPALNAME()."*
 
 ---
 
 ## 🏁 Conclusão
 
-A utilização de IA no aprendizado técnico provou ser um diferencial para a preparação da **PL-300**. Através do **NotebookLM**, foi possível centralizar conhecimentos dispersos em roteiros lógicos, permitindo uma revisão focada onde o estudante assume o controle da informação, gerando materiais úteis tanto para a certificação quanto para o uso profissional diário no **Microsoft Power BI**.
+A utilização de IA no aprendizado técnico provou ser um diferencial para a preparação da **PL-300**. Através do **NotebookLM**, foi possível centralizar conhecimentos dispersos em roteiros lógicos, transformando a documentação passiva em uma ferramenta ativa de estudo.
 
 ---
+*Projeto desenvolvido para o portfólio de estudos da [DIO](https://www.dio.me/bootcamp/bradesco-genai-dados).*
